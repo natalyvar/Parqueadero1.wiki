@@ -1,0 +1,11 @@
+Welcome to the Parqueadero1 wiki!
+
+Esta aplicación se construye para la gestión de un Parqueadero. Se cuenta con 30 espacios para parqueo de motos. Se desea registrar la entrada y salida de las motos. Los datos para ingreso son placa, fecha y hora del ingreso, identificación del conductor. Para salir con la placa. .  
+
+La aplicación es versión Stand-alone que gestiona el parqueadero. 
+
+| Requerimientos | Versión |
+|------|-----|
+| JDK |1.8 o superior|
+
+Elaborado por: Nataly Vargas
