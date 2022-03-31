@@ -7,7 +7,7 @@
 | Nombre | Registro Parqueadero |
 | Descripción | Hacer un registro para un parqueadero para el ingreso y salida de 30 motos. |
 | Datos entrada| Identificación, placa, fecha y hora de ingreso. |
-| Datos salida| Placa |
+| Datos salida| Mensaje "Su moto se registro exitosamente" |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
@@ -21,7 +21,7 @@
 | -----| ---- |
 | 1. Registrar los datos entrada que son placa, fecha, hora e identificación |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Registrar datos de salida que es la placa |
+
 
 ## Excepciones
 
