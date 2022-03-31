@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Nataly - 29-03-22 |
+| Autor | Nataly Vargas - 29-03-22 |
 | Nombre | Registro Parqueadero |
 | Descripción | Hacer un registro para un parqueadero para el ingreso y salida de 30 motos. |
 | Datos entrada| Identificación, placa, fecha y hora de ingreso. |
