@@ -9,5 +9,7 @@ La aplicación es versión Stand-alone que gestiona el parqueadero.
 | JDK |1.8 o superior|
 
 Elaborado por: Nataly Vargas.
+
 Elaborado para: Giovanny Briceño.
+
 Elaborado en: Universidad Central.
