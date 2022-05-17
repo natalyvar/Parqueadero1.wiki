@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Nataly - 29-03-22 |
 | Nombre | Salida Parqueadero |
-| Descripción | Construir una aplicación para la gestión de un Parqueadero. Se cuenta con 30 espacios para parqueo de motos. Se desea registrar la entrada y salida de las motos. Los datos para ingreso son placa, fecha y hora del ingreso, identificación del conductor. Para salir con la placa. . |
+| Descripción |Se debe registrar la salida de la moto, para esto se requiere la placa y detener el tiempo y así calcular cuando debe pagar de acuerdo a lo que estuvo dentro del parqueadero . |
 | Datos entrada|Placa y calcular cuanto debe pagar |
 | Datos salida| Mensaje "Puede retirar su moto con éxito" |
 | Actor | usuario |
