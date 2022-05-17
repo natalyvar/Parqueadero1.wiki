@@ -8,7 +8,7 @@
 | Descripción |Se debe registrar la salida de la moto, para esto se requiere la placa y detener el tiempo y así calcular cuando debe pagar de acuerdo a lo que estuvo dentro del parqueadero . |
 | Datos entrada|Placa y calcular cuanto debe pagar |
 | Datos salida| Mensaje "Puede retirar su moto con éxito" |
-| Actor | usuario |
+| Actor | Usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
