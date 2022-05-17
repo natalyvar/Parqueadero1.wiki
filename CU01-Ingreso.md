@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Nataly Vargas - 29-03-22 |
 | Nombre | Registro Parqueadero |
-| Descripción | Hacer un registro para el ingreso y salida de 30 motos. |
+| Descripción | Hacer un registro para el ingreso de 30 motos se debe registrar la fecha y hora de la entrada para así calcular cuanto debe pagar. |
 | Datos entrada| Identificación, placa, fecha y hora de ingreso. |
 | Datos salida| Mensaje "Su moto se registro exitosamente" |
 | Actor | usuario |
