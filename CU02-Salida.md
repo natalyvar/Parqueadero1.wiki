@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Nataly - 29-03-22 |
+| Autor | Nataly Vargas |
 | Nombre | Salida Parqueadero |
 | Descripción |Se debe registrar la salida de la moto, para esto se requiere la placa y detener el tiempo y así calcular cuando debe pagar de acuerdo a lo que estuvo dentro del parqueadero . |
 | Datos entrada|Placa y calcular cuanto debe pagar |
