@@ -9,7 +9,7 @@
 | Datos entrada| Placa, hora y fecha de salida. |
 | Datos salida| Tiempo de la moto en el parqueadero y monto a pagar. |
 | Actor | Usuario |
-| Requerimiento  base  | RQ01|
+| Requerimiento  base  | RQ02|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup|![image](https://user-images.githubusercontent.com/102613047/164411426-510b8aaf-fef3-48c4-a965-6add8a500043.png)|
