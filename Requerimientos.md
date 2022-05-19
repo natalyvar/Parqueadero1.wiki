@@ -1,3 +1,3 @@
 | Código| Descripción | Usuario | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Esta aplicación funciona para la gestión de un Parqueadero. Se cuenta con 30 espacios para parqueo de motos. Se desea registrar la entrada y salida de las motos. Los datos para ingreso son placa, fecha y hora del ingreso, identificación del conductor. Para salir se requiere la placa y mirar cuanto va a pagar de acuerdo al tiempo que estuvo. | Juan Abril | Nataly Vargas |
+| RQ01 | Esta aplicación tiene como función la gestión de un Parqueadero. Se cuenta con un cupo máximo de 30 espacios para parqueo de motos. Se desea registrar la entrada y salida de las motos. Los datos para ingreso son placa, fecha, hora del ingreso e identificación del conductor. Para salir se requiere la placa y la aplicación mostrara cuanto debe pagar de acuerdo al tiempo que estuvo. | El Usuario | Nataly Vargas |
