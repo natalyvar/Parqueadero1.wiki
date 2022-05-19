@@ -1,12 +1,12 @@
-### Almacenar un destino de viaje
+### Salida de la moto
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Nataly Vargas |
 | Nombre | Salida Parqueadero |
-| Descripción |Se debe registrar la salida de la moto, para esto se requiere la placa y detener el tiempo y así calcular cuando debe pagar de acuerdo a lo que estuvo dentro del parqueadero . |
-| Datos entrada|Placa y calcular cuanto debe pagar |
+| Descripción |Se debe registrar la salida de la moto, para esto se requiere la placa e ingresar la hora de salida, para así calcular cuanto debe pagar. |
+| Datos entrada| Placa, hora y fecha de salida. |
 | Datos salida| Mensaje "Puede retirar su moto con éxito" |
 | Actor | Usuario |
 | Requerimiento  base  | RQ01|
