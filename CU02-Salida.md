@@ -7,7 +7,7 @@
 | Nombre | Salida Parqueadero |
 | Descripción |Se debe registrar la salida de la moto, para esto se requiere la placa e ingresar la hora de salida, para así calcular cuanto debe pagar. |
 | Datos entrada| Placa, hora y fecha de salida. |
-| Datos salida| Mensaje "Puede retirar su moto con éxito" |
+| Datos salida| Tiempo de la moto en el parqueadero y monto a pagar. |
 | Actor | Usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
@@ -21,7 +21,10 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Registrar datos de salida que es la placa |
+| | 4. Registrar datos de salida que es la placa, fecha y hora |
+| | 5. Validar los datos|
+| | 6. Mensaje "Debe pagar $ y puede retirar su moto con éxito" |
+
 
 ## Excepciones
 
