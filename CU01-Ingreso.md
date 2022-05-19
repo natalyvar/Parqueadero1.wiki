@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Nataly Vargas - 29-03-22 |
 | Nombre | Registro Parqueadero |
-| Descripción | Hacer un registro para el ingreso de 30 motos se debe registrar la fecha y hora de la entrada para así calcular cuanto debe pagar. |
+| Descripción | Hacer un registro para ingresar un máximo de 30 motos, se debe ingresar la fecha, hora, placa y la identificación del conductor para generar el cupo. |
 | Datos entrada| Identificación, placa, fecha y hora de ingreso. |
 | Datos salida| Mensaje "Su moto se registro exitosamente" |
 | Actor | usuario |
