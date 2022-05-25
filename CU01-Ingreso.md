@@ -1,4 +1,4 @@
-## Identificación
+## Ingreso
 
 | Campo| Información|
 | -----| ---- |
