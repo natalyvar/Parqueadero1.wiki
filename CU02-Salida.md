@@ -1,10 +1,10 @@
-### Salida de la moto
+### Salida
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Nataly Vargas - 19-05-2022 |
-| Nombre | Salida Parqueadero |
+| Nombre | Salida |
 | Descripción |Se debe registrar la salida de la moto, para esto se requiere la placa e ingresar la hora de salida, para así calcular cuanto debe pagar. |
 | Datos entrada| Placa, hora y fecha de salida. |
 | Datos salida| Tiempo de la moto en el parqueadero y monto a pagar. |
